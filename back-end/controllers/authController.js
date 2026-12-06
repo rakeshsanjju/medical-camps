@@ -49,7 +49,7 @@ const ALLOWED_USERS = {
   },
 
   "praveen@avishospitals.com": {
-    role: "campaigner",
+    role: "admin",
   },
 
   /* -------------------------
@@ -59,6 +59,14 @@ const ALLOWED_USERS = {
   "tirupaticentre@avishospitals.com": {
     role: "campaigner",
   },
+
+    "gottesuman2026@gmail.com": {
+    role: "campaigner",
+  },
+
+
+
+ 
 
   "sanjurakeshdasari4@gmail.com": {
     role: "campaigner",
