@@ -52,6 +52,10 @@ const ALLOWED_USERS = {
     role: "admin",
   },
 
+  "babashaik@avisvascularcentre.com": {
+    role: "admin",
+  },
+
   /* -------------------------
        CAMPAIGNER
     ------------------------- */
@@ -115,11 +119,7 @@ const ALLOWED_USERS = {
   "nazeer.shaike2@gmail.com": {
     role: "counsellor",
   },
-
-  "babashaik@avisvascularcentre.com": {
-    role: "counsellor",
-  },
-
+  
   "richard@avishospitals.com": {
     role: "counsellor",
   },
