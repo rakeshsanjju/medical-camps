@@ -49,7 +49,7 @@ const ALLOWED_USERS = {
   },
 
   "praveen@avishospitals.com": {
-    role: "campaigner",
+    role: "admin",
   },
 
   "babashaik@avisvascularcentre.com": {
